@@ -1,0 +1,12 @@
+# Top-level ignores (each subproject also has its own .gitignore)
+node_modules/
+.next/
+.vercel/
+.DS_Store
+*.log
+.env*
+
+# Task 1 — generated thumbnails are placed here after running prompts; keep
+# the folder structure but ignore the actual PNGs until the operator commits them.
+task1/generated/*.png
+!task1/generated/.gitkeep
